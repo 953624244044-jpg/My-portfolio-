@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J. Raja Durgeswari — Full Stack Web Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of J. Raja Durgeswari — Full Stack Web Developer, Zoho Corporation Intern, and B.Tech CSBS student building practical, user-friendly web applications."
+  />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-spotlight" id="bgSpotlight" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#top" class="brand" aria-label="J. Raja Durgeswari Home">
+        <span class="brand-avatar-ring">
+          <img src="assets/profile.jpg" alt="J. Raja Durgeswari" class="brand-avatar" />
+        </span>
+        <span class="brand-name">Raja Durgeswari</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="cmdTrigger"
+          aria-label="Open quick command palette"
+          title="Quick Command Palette (Ctrl+K)"
+        >
+          <span class="cmd-icon" aria-hidden="true">⌘</span>
+          <span class="cmd-label">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle light or dark theme"
+          title="Switch Theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Bento Section -->
+    <section class="hero section container" id="about">
+      <div class="hero-bento">
+        <!-- Main Introduction Card -->
+        <div class="bento-card hero-main reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Full-Stack Developer Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">J. Raja Durgeswari</span>.
+          </h1>
+          <div class="role-ticker" aria-live="polite">
+            <span class="role-prefix">focusing on</span>
+            <span class="role-word" id="roleTicker">Full-Stack Java &amp; MySQL</span>
+          </div>
+          <p class="hero-subtitle">
+            Full Stack Web Developer &amp; B.Tech CSBS Student crafting clean, database-driven, and user-centric web applications.
+          </p>
+          <p class="hero-bio">
+            Third-year Computer Science and Business Systems undergraduate at Ramco Institute of Technology and former
+            <strong>Full Stack Web Developer Intern at Zoho Corporation</strong>. Passionate about Java web architectures,
+            relational databases, and solving real-world problems with thoughtful software.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="openResumeHero">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Resume</span>
+            </button>
+            <a
+              href="assets/J_Raja_Durgeswari_Resume.pdf"
+              download="J_Raja_Durgeswari_Resume.pdf"
+              class="btn btn-secondary"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download PDF</span>
+            </a>
+            <button type="button" class="btn btn-ghost" id="copyEmailHero">
+              <span>Copy Email</span>
+            </button>
+            <a
+              href="https://github.com/953624244044-jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <span>GitHub</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/j-raja-durgeswari-3041b332a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <span>LinkedIn</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Side Bento Showcase: Portrait + Quick Highlights -->
+        <div class="hero-side">
+          <div class="bento-card portrait-card tilt-card reveal">
+            <div class="portrait-aura" aria-hidden="true"></div>
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of J. Raja Durgeswari, Full Stack Web Developer"
+                class="portrait-img"
+              />
+              <div class="portrait-overlay">
+                <div class="portrait-badges">
+                  <span class="portrait-pill">Zoho Intern '26</span>
+                  <span class="portrait-pill pill-indigo">CSBS · 7.81 CGPA</span>
+                </div>
+                <span class="portrait-location">Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-mini-grid">
+            <div class="bento-card highlight-card reveal">
+              <span class="card-kicker">Internship</span>
+              <h2 class="highlight-title">Zoho Corp</h2>
+              <p class="highlight-sub">Built <strong>Student Management System</strong></p>
+              <span class="mono-meta">Jun–Jul 2026 · Rated Good</span>
+            </div>
+
+            <div class="bento-card highlight-card accent-border reveal">
+              <span class="card-kicker">Recognition</span>
+              <h2 class="highlight-title">1st Prize</h2>
+              <p class="highlight-sub">AI VISTA 2K26 Symposium</p>
+              <span class="mono-meta">TSM-TECHNOVA Finalist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section container" id="experience">
+      <div class="section-head reveal">
+        <span class="section-tag">01 / Experience &amp; Education</span>
+        <h2 class="section-title">Where I've Built &amp; Learned</h2>
+      </div>
+
+      <div class="exp-grid">
+        <!-- Internship Card -->
+        <article class="bento-card exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <span class="badge badge-teal">Internship</span>
+              <h3>Full Stack Web Developer Intern</h3>
+              <p class="exp-org">Zoho Corporation Private Limited · Chennai, Tamil Nadu</p>
+            </div>
+            <span class="mono-pill">Jun 2026 – Jul 2026</span>
+          </div>
+
+          <ul class="exp-list">
+            <li>
+              Designed and developed <strong>Student Management System</strong>, a full-stack web application that manages student details with structured backend workflows.
+            </li>
+            <li>
+              Built clean, responsive user interfaces using <strong>HTML, CSS, and JavaScript</strong>.
+            </li>
+            <li>
+              Architected the <strong>MySQL</strong> database schema and wrote optimized SQL queries for CRUD operations and data retrieval.
+            </li>
+            <li>
+              Awarded an Internship Completion Certificate from Zoho Corporation with performance and conduct rated <strong>Good</strong>.
+            </li>
+          </ul>
+        </article>
+
+        <!-- Education Timeline Card -->
+        <article class="bento-card edu-card reveal">
+          <div class="exp-header">
+            <div>
+              <span class="badge badge-indigo">Education</span>
+              <h3>Academic Journey</h3>
+            </div>
+          </div>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <h4>B.Tech — Computer Science &amp; Business Systems</h4>
+                  <span class="mono-meta">3rd Year · Present</span>
+                </div>
+                <p class="timeline-place">Ramco Institute of Technology, Rajapalayam</p>
+                <span class="score-pill">CGPA: 7.81</span>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <h4>Higher Secondary Education (HSC)</h4>
+                  <span class="mono-meta">2022 – 2024</span>
+                </div>
+                <p class="timeline-place">Government Girls Higher Secondary School, Kadayanallur</p>
+                <span class="score-pill">77%</span>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <div class="timeline-top">
+                  <h4>Secondary Education (SSLC)</h4>
+                  <span class="mono-meta">2021 – 2022</span>
+                </div>
+                <p class="timeline-place">Government Girls Higher Secondary School, Kadayanallur</p>
+                <span class="score-pill">69%</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section container" id="projects">
+      <div class="section-head section-head-row reveal">
+        <div>
+          <span class="section-tag">02 / Featured Projects</span>
+          <h2 class="section-title">Selected Full-Stack Work</h2>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All (4)</button>
+          <button type="button" class="filter-btn" data-filter="social">Social Impact</button>
+          <button type="button" class="filter-btn" data-filter="campus">Operations &amp; Admin</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Food Rush -->
+        <article class="bento-card project-card reveal" data-category="social" data-project="food-rush">
+          <div class="project-visual visual-food">
+            <div class="visual-mockup">
+              <div class="mock-bar">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <span class="mock-url">foodrush / surplus-deals</span>
+              </div>
+              <div class="mock-content">
+                <div class="mock-header-row">
+                  <div class="mock-chip">Surplus Deals · -50%</div>
+                  <span class="mock-status">Location Search</span>
+                </div>
+                <div class="mock-feature-line">
+                  <span class="mock-feature-title">Nearby Restaurant Listings</span>
+                  <span class="mock-feature-tag">Live Reserve</span>
+                </div>
+                <div class="mock-cards-row">
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Deals</span>
+                    <strong>Discount Tracking</strong>
+                  </div>
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Database</span>
+                    <strong>MySQL + JDBC</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-num">01</span>
+              <span class="project-type">Social Impact · Web App</span>
+            </div>
+            <h3>Food Rush — Food Saving Application</h3>
+            <p>
+              A web platform built to reduce food waste by connecting local restaurants with customers through discounted surplus meals.
+            </p>
+            <ul class="project-highlights">
+              <li>Restaurant listings &amp; location-based search</li>
+              <li>Real-time food reservations &amp; discount tracking</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Java</span>
+              <span>JSP &amp; JDBC</span>
+              <span>MySQL</span>
+              <span>HTML / CSS</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project="food-rush">
+                Inspect Architecture
+              </button>
+              <a
+                href="https://github.com/953624244044-jpg?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: LIFEConnect -->
+        <article class="bento-card project-card reveal" data-category="social" data-project="lifeconnect">
+          <div class="project-visual visual-blood">
+            <div class="visual-mockup">
+              <div class="mock-bar">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <span class="mock-url">lifeconnect / donor-match</span>
+              </div>
+              <div class="mock-content">
+                <div class="mock-header-row">
+                  <div class="mock-chip chip-rose">O+ Donor Match Ready</div>
+                  <span class="mock-status">Emergency Portal</span>
+                </div>
+                <div class="mock-feature-line">
+                  <span class="mock-feature-title">Donor Registry &amp; Blood Requests</span>
+                  <span class="mock-feature-tag">Verified</span>
+                </div>
+                <div class="mock-cards-row">
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Matching</span>
+                    <strong>Patient ↔ Donor</strong>
+                  </div>
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Control</span>
+                    <strong>Admin Console</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-num">02</span>
+              <span class="project-type">Healthcare · Management System</span>
+            </div>
+            <h3>LIFEConnect — Blood Bank Management System</h3>
+            <p>
+              A centralized web application bridging blood donors and patients in urgent need with structured matching and admin oversight.
+            </p>
+            <ul class="project-highlights">
+              <li>Donor registration &amp; emergency blood requests</li>
+              <li>Automated donor matching &amp; admin management</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Java</span>
+              <span>JSP &amp; JDBC</span>
+              <span>MySQL</span>
+              <span>HTML / CSS</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project="lifeconnect">
+                Inspect Architecture
+              </button>
+              <a
+                href="https://github.com/953624244044-jpg?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Hostel Complaint & Enquiry Management System -->
+        <article class="bento-card project-card reveal" data-category="campus" data-project="hostel">
+          <div class="project-visual visual-hostel">
+            <div class="visual-mockup">
+              <div class="mock-bar">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <span class="mock-url">hostel-portal / tickets</span>
+              </div>
+              <div class="mock-content">
+                <div class="mock-header-row">
+                  <div class="mock-chip chip-indigo">Ticket #204 · Resolved</div>
+                  <span class="mock-status">Admin Sync</span>
+                </div>
+                <div class="mock-feature-line">
+                  <span class="mock-feature-title">Student Complaint &amp; Notice Feed</span>
+                  <span class="mock-feature-tag">Tracked</span>
+                </div>
+                <div class="mock-cards-row">
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Workflow</span>
+                    <strong>Staff Assignment</strong>
+                  </div>
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Module</span>
+                    <strong>Announcements</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-num">03</span>
+              <span class="project-type">Campus Portal · Operations</span>
+            </div>
+            <h3>Hostel Complaint &amp; Enquiry Management System</h3>
+            <p>
+              A dedicated student portal streamlining hostel issue reporting, staff assignment, campus announcements, and resolution tracking.
+            </p>
+            <ul class="project-highlights">
+              <li>Student complaint submission &amp; status tracking</li>
+              <li>Staff management, announcements &amp; admin dashboard</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Java</span>
+              <span>JSP &amp; JDBC</span>
+              <span>SQL</span>
+              <span>HTML / CSS</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project="hostel">
+                Inspect Architecture
+              </button>
+              <a
+                href="https://github.com/953624244044-jpg?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: Student Dashboard (Zoho Corporation Internship) -->
+        <article class="bento-card project-card reveal" data-category="campus" data-project="student-dashboard">
+          <div class="project-visual visual-student">
+            <div class="visual-mockup">
+              <div class="mock-bar">
+                <div class="mock-dots"><span></span><span></span><span></span></div>
+                <span class="mock-url">zoho-intern / student-db</span>
+              </div>
+              <div class="mock-content">
+                <div class="mock-header-row">
+                  <div class="mock-chip chip-gold">Zoho Internship · CRUD</div>
+                  <span class="mock-status">MySQL Schema</span>
+                </div>
+                <div class="mock-feature-line">
+                  <span class="mock-feature-title">Student Records &amp; Data Retrieval</span>
+                  <span class="mock-feature-tag">Full Stack</span>
+                </div>
+                <div class="mock-cards-row">
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Frontend</span>
+                    <strong>Responsive UI</strong>
+                  </div>
+                  <div class="mock-mini">
+                    <span class="mock-mini-label">Backend</span>
+                    <strong>SQL CRUD API</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-num">04</span>
+              <span class="project-type">Zoho Internship · Full Stack</span>
+            </div>
+            <h3>Student Management System</h3>
+            <p>
+              Full-stack web application built during my internship at Zoho Corporation to manage student details with responsive views and MySQL CRUD workflows.
+            </p>
+            <ul class="project-highlights">
+              <li>Responsive UI built with HTML, CSS &amp; JavaScript</li>
+              <li>MySQL schema design &amp; SQL queries for CRUD operations</li>
+            </ul>
+            <div class="tech-pills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn btn-secondary btn-sm view-project-btn" data-project="student-dashboard">
+                Inspect Architecture
+              </button>
+              <a
+                href="https://github.com/953624244044-jpg?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost btn-sm"
+              >
+                GitHub ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills & Tools Section -->
+    <section class="section container" id="skills">
+      <div class="section-head reveal">
+        <span class="section-tag">03 / Technical Toolkit</span>
+        <h2 class="section-title">Skills, Databases &amp; Tools</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="bento-card skill-group reveal">
+          <div class="skill-icon">{}</div>
+          <h3>Backend &amp; Programming</h3>
+          <p class="skill-desc">Core languages and server-side technologies for building structured web logic.</p>
+          <div class="tech-pills">
+            <span>Java</span>
+            <span>JSP &amp; JDBC</span>
+            <span>Python</span>
+            <span>SQL</span>
+          </div>
+        </div>
+
+        <div class="bento-card skill-group reveal">
+          <div class="skill-icon">&lt;/&gt;</div>
+          <h3>Frontend Web</h3>
+          <p class="skill-desc">Crafting accessible, responsive, and clean browser interfaces.</p>
+          <div class="tech-pills">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Responsive UI</span>
+          </div>
+        </div>
+
+        <div class="bento-card skill-group reveal">
+          <div class="skill-icon">DB</div>
+          <h3>Databases &amp; Analytics</h3>
+          <p class="skill-desc">Schema design, CRUD query optimization, NoSQL concepts, and visual BI.</p>
+          <div class="tech-pills">
+            <span>MySQL</span>
+            <span>MongoDB</span>
+            <span>Power BI</span>
+          </div>
+        </div>
+
+        <div class="bento-card skill-group reveal">
+          <div class="skill-icon">IDE</div>
+          <h3>Tools &amp; Platforms</h3>
+          <p class="skill-desc">Daily development environments for Java full-stack and modern web workflows.</p>
+          <div class="tech-pills">
+            <span>NetBeans IDE</span>
+            <span>Visual Studio Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section class="section container" id="achievements">
+      <div class="section-head section-head-row reveal">
+        <div>
+          <span class="section-tag">04 / Recognition &amp; Learning</span>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Switch between Achievements and Certifications">
+          <button type="button" class="tab-btn active" data-tab="tab-achievements">Achievements (7)</button>
+          <button type="button" class="tab-btn" data-tab="tab-certificates">Certifications (8)</button>
+        </div>
+      </div>
+
+      <!-- Tab 1: Achievements -->
+      <div class="tab-panel active" id="tab-achievements">
+        <div class="records-grid">
+          <article class="bento-card record-card reveal">
+            <span class="record-badge badge-gold">1st Prize</span>
+            <h3>AI VISTA 2K26 National Level Symposium</h3>
+            <p>Secured First Prize at the national-level technical symposium.</p>
+          </article>
+
+          <article class="bento-card record-card reveal">
+            <span class="record-badge badge-teal">Grand Finale</span>
+            <h3>TSM-TECHNOVA 2026</h3>
+            <p>Selected for and participated in the Grand Finale of the National AI Innovation Challenge.</p>
+          </article>
+
+          <article class="bento-card record-card reveal">
+            <span class="record-badge badge-indigo">Certificate of Merit</span>
+            <h3>IBM India Research Lab — LLMs Series</h3>
+            <p>Awarded Certificate of Merit for meritorious performance in the Large Language Models lecture series led by IBM scientists.</p>
+          </article>
+
+          <article class="bento-card record-card reveal">
+            <span class="record-badge badge-indigo">Hackathon</span>
+            <h3>Adobe University Hackathon (2026)</h3>
+            <p>Collaborated and built under time constraints in the university hackathon organized by Adobe.</p>
+          </article>
+
+          <article class="bento-card record-card reveal">
+            <span class="record-badge badge-teal">Final Level</span>
+            <h3>Srinivasa Ramanujan Mathematical Competitions 2025–26</h3>
+            <p>Demonstrated strong analytical and problem-solving capability by reaching the National Final level.</p>
+          </article>
+
+          <article class="bento-card record-card reveal">
+            <span class="record-badge badge-indigo">Certificate of Merit</span>
+            <h3>Current Technology Trends &amp; Emerging Opportunities</h3>
+            <p>Recognized for meritorious performance on emerging industry technologies and trends.</p>
+          </article>
+
+          <article class="bento-card record-card reveal">
+            <span class="record-badge badge-teal">B1 Level</span>
+            <h3>Cambridge English Upskill Assessment</h3>
+            <p>Achieved B1 Level proficiency across reading, listening, speaking, and writing.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Tab 2: Certifications & Workshops -->
+      <div class="tab-panel" id="tab-certificates">
+        <div class="records-grid">
+          <article class="bento-card record-card">
+            <span class="record-badge badge-teal">Security</span>
+            <h3>Ethical Hacker</h3>
+            <p>Cisco Networking Academy</p>
+          </article>
+
+          <article class="bento-card record-card">
+            <span class="record-badge badge-indigo">Database</span>
+            <h3>MongoDB Overview: Core Concepts &amp; Architecture</h3>
+            <p>MongoDB</p>
+          </article>
+
+          <article class="bento-card record-card">
+            <span class="record-badge badge-indigo">AI / Systems</span>
+            <h3>Systems for Large Language Models (LLMs)</h3>
+            <p>Industry-Assisted Online Lecture Series</p>
+          </article>
+
+          <article class="bento-card record-card">
+            <span class="record-badge badge-teal">Hardware &amp; IoT</span>
+            <h3>LEAP Bootcamp — Reverse Engineering &amp; Arduino Automation</h3>
+            <p>Hands-on Technical Bootcamp</p>
+          </article>
+
+          <article class="bento-card record-card">
+            <span class="record-badge badge-indigo">Cloud</span>
+            <h3>Account Security using Alibaba Cloud</h3>
+            <p>Technical Guest Lecture</p>
+          </article>
+
+          <article class="bento-card record-card">
+            <span class="record-badge badge-teal">Analytics</span>
+            <h3>Business Intelligence Tools</h3>
+            <p>Online Technical Webinar</p>
+          </article>
+
+          <article class="bento-card record-card">
+            <span class="record-badge badge-gold">Competition</span>
+            <h3>AI VISTA 2K26 National Level Symposium</h3>
+            <p>First Prize Winner</p>
+          </article>
+
+          <article class="bento-card record-card">
+            <span class="record-badge badge-teal">Competition</span>
+            <h3>National Level Srinivasa Ramanujan Math Competition</h3>
+            <p>2025–26 Final Level Qualifier</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section container" id="contact">
+      <div class="bento-card contact-wrapper reveal">
+        <div class="contact-info">
+          <span class="section-tag">05 / Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Meaningful Together</h2>
+          <p class="contact-lead">
+            I'm actively looking for full-stack web development internships, entry-level roles, and collaborative tech projects.
+            Feel free to reach out directly via email or LinkedIn.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-row">
+                <a href="mailto:rajadurgeshwari@gmail.com">rajadurgeshwari@gmail.com</a>
+                <button type="button" class="mini-copy-btn" id="copyEmailFooter" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <a
+                href="https://github.com/953624244044-jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/953624244044-jpg
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/j-raja-durgeswari-3041b332a"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/j-raja-durgeswari-3041b332a
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Resume</span>
+              <div class="contact-value-row">
+                <button type="button" class="inline-link-btn" id="openResumeContact">Preview Resume PDF</button>
+                <a
+                  href="assets/J_Raja_Durgeswari_Resume.pdf"
+                  download="J_Raja_Durgeswari_Resume.pdf"
+                  class="mini-copy-btn"
+                >
+                  Download
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span>Tamil Nadu, India (Kadayanallur / Rajapalayam)</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Send a Quick Message</h3>
+          <div class="form-field">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="name" placeholder="e.g., Hiring Manager / Recruiter" required />
+          </div>
+          <div class="form-field">
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" name="subject" placeholder="Internship / Collaboration Opportunity" required />
+          </div>
+          <div class="form-field">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Hi Raja Durgeswari, I saw your portfolio and..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Compose Email</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+            </svg>
+          </button>
+          <p class="form-note">Opens your default email client pre-addressed to rajadurgeshwari@gmail.com.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <p>© <span id="currentYear"></span> J. Raja Durgeswari. Crafted with precision.</p>
+    <div class="footer-links">
+      <a href="#top">Back to Top ↑</a>
+      <a href="assets/J_Raja_Durgeswari_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      <a href="https://github.com/953624244044-jpg" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/j-raja-durgeswari-3041b332a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:rajadurgeshwari@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog bento-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      <span class="badge badge-teal" id="modalCategory">Project</span>
+      <h2 id="modalTitle">Project Title</h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-columns">
+        <div class="modal-block">
+          <h4>Problem Solved</h4>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="modal-block">
+          <h4>Key Modules &amp; Features</h4>
+          <ul id="modalFeatures"></ul>
+        </div>
+      </div>
+
+      <div class="modal-block">
+        <h4>Tech Stack</h4>
+        <div class="tech-pills" id="modalTech"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle" hidden>
+    <div class="modal-dialog resume-dialog bento-card">
+      <button type="button" class="modal-close" id="resumeModalClose" aria-label="Close resume preview">✕</button>
+      <div class="resume-modal-head">
+        <div>
+          <span class="badge badge-teal">Curriculum Vitae</span>
+          <h2 id="resumeModalTitle">J. Raja Durgeswari — Resume</h2>
+        </div>
+        <div class="resume-modal-actions">
+          <a
+            href="assets/J_Raja_Durgeswari_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary btn-sm"
+          >
+            Open Full Tab ↗
+          </a>
+          <a
+            href="assets/J_Raja_Durgeswari_Resume.pdf"
+            download="J_Raja_Durgeswari_Resume.pdf"
+            class="btn btn-primary btn-sm"
+          >
+            Download PDF
+          </a>
+        </div>
+      </div>
+      <div class="resume-frame-wrap">
+        <iframe
+          src="assets/J_Raja_Durgeswari_Resume.pdf"
+          title="J. Raja Durgeswari Resume PDF"
+          class="resume-iframe"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K / Cmd+K) -->
+  <div class="modal-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-label="Command Palette" hidden>
+    <div class="cmd-dialog bento-card">
+      <div class="cmd-input-row">
+        <span aria-hidden="true">⌘</span>
+        <input
+          type="text"
+          id="cmdInput"
+          placeholder="Type a command or section (e.g., projects, zoho, theme, email)..."
+          autocomplete="off"
+        />
+        <kbd>ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmdList" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
